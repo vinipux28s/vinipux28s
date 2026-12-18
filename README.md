@@ -1,16 +1,18 @@
-## Hi there 👋
+# Oleksandr Vinichenko
 
-<!--
-**vinipux28s/vinipux28s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack and systems engineer in Burgas, Bulgaria. I build .NET and React applications, collaborative editors and tools that work offline. I interned at Atomity and Technologica and co-founded Vectant.
 
-Here are some ideas to get you started:
+[Portfolio](https://oleksandr-vinichenko.com/en/) · [Résumé (PDF)](https://oleksandr-vinichenko.com/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/oleksandr-vinichenko-vinipux28/) · [Email](mailto:viniwell2807@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | What I built |
+| --- | --- |
+| [Motion](https://gitlab.com/vinipux28/motion) | A local-first workspace with a Tauri desktop client, SQLite storage and collaborative editing with Yjs. |
+| [AUTOCAR #009](https://gitlab.com/vinipux28/autonomous-car) | A 4WD robot that tracks lanes with OpenCV. [See the case study](https://autonomous-car.oleksandr-vinichenko.com/). |
+| [DotLink](https://gitlab.com/vinipux28/dotlink) | A developer community with personalized feeds and live messaging built with ASP.NET Core, React and SignalR. |
+| [Hades](https://gitlab.com/vinipux28/hades-school-events) | I led the team that won AIBEST Tech Academy 2026 with a school events platform that handles registrations and waitlists. |
+| [Atomity Frontend Challenge](https://gitlab.com/vinipux28/atomity-technical-task) | A three-level breakdown of sample inventory costs by category, product and metric. [Try the demo](https://atomity-technical-task.vercel.app/). |
+| [HiveMind](https://gitlab.com/vinipux28/hivemind) | A hackathon project that turns personal goals into quests people can work on together. |
+
+[How I built my portfolio](https://gitlab.com/vinipux28/personal-website)
